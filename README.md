@@ -4,6 +4,9 @@ Watches `casiostore.bhawar.com` for deeply discounted, **in-stock** Casio
 watches and alerts you the moment one appears — with a photo, via push
 notification and (optionally) email.
 
+![Screenshot of the app](image/Screenshot_20261110_113341.jpg)
+
+
 ## How it works
 
 1. Sweeps the public Shopify JSON feeds for `/collections/all` **plus**
